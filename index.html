@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8eef0">
+<title>Estudio de María Celdrán</title>
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22Estudio%20de%20Mar%C3%ADa%20Celdr%C3%A1n%22%2C%20%22short_name%22%3A%20%22Mar%C3%ADa%20Celdr%C3%A1n%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23f8eef0%22%2C%20%22theme_color%22%3A%20%22%23f8eef0%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A//www.w3.org/2000/svg%2522%2520viewBox%253D%25220%25200%2520100%2520100%2522%2520xmlns%253Ac2pa%253D%2522http%253A//c2pa.org/manifest%2522%253E%253Crect%2520width%253D%2522100%2522%2520height%253D%2522100%2522%2520rx%253D%252222%2522%2520fill%253D%2522%2523b76e79%2522/%253E%253Ctext%2520x%253D%252250%2522%2520y%253D%252268%2522%2520font-size%253D%252252%2522%2520text-anchor%253D%2522middle%2522%253E%25F0%259F%2592%2585%253C/text%253E%253Cmetadata%253E%253Cc2pa%253Amanifest%253EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2M2EwM2E5Ni00NTQyLTRkODMtYWI4NS1mZmE0MDQzZWIyYmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJN8S5DQnAfD2wCoXDWSZ/gAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNWY3ODcyMC1jYjFkLTQ5NWMtOTFlYS1jNGI2MDM0OTMzNmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJwqDzODe7wEqG6L9bJfpHAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg%252BivHoBhxyk6nah0rBDlLLJY2dY%252Bm6DA0/sMGP7kjGoKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDjOVTUMaSkeCoA/QdyLAJ8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCDvuBcauRwU9h1sEXpXvKYCm7kipANnJy/ZX%252BnideWBlmRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBj3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYzYTAzYTk2LTQ1NDItNGQ4My1hYjg1LWZmYTQwNDNlYjJiYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIxYzY3YzJiLWRkZWQtNDRhMS1hMzY4LWI1ODY0ODBjNTA2MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD6K8egGHHKTqdqHSsEOUssljZ1j6boMDT%252BwwY/uSMagqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggtasyCnzVBgBjiu%252BRfkklBJiRu2skoDi9o5AWuTb9Sg%252BiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgglc5Js4mhpwD4fzQK4k4hZneoOiR0FXxJavxrpq1LCA90Y2xhaW1fZ2VuZXJhdG9yX2luZm%252BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%252BOPEz5o%252BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1%252BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%252B1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQG7X8eC8ZQwgsaGiLagG39wJLa9C81BHpQ/wZYGj78ElAyUnDkfPy4SHNRStOTrCeU2jVlEbyNBWitl0w58CoUI%253D%253C/c2pa%253Amanifest%253E%253C/metadata%253E%253C/svg%253E%250A%22%2C%20%22sizes%22%3A%20%22any%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%7D%5D%7D">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{--bg:#f8eef0;--card:#fff;--ink:#4a2e38;--rose:#b76e79;--blush:#eccfd3;--nude:#e9ddd3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+main{max-width:440px;margin:auto;padding:24px 16px}
+h1,h2{font-family:Italiana,serif;font-weight:400;margin:0 0 8px;font-size:2rem}
+input,button{font:inherit;border-radius:12px;padding:12px;border:1px solid var(--blush)}
+input:not([type=checkbox]){width:100%;margin-bottom:10px;background:#fff;color:var(--ink)}
+button{background:var(--ink);color:#fff;border:0;cursor:pointer;font-weight:600}
+button.soft{background:var(--nude);color:var(--ink);padding:8px 12px}
+button.wide{width:100%;margin-top:8px}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.box{background:var(--card);border-radius:20px;padding:20px;margin-bottom:16px}
+.loyalty{background:linear-gradient(150deg,#fff,var(--blush));border-radius:24px;padding:24px;box-shadow:0 18px 40px -18px #b76e7980;transition:.6s}
+.loyalty.done{background:linear-gradient(150deg,#fff3df,#e8b7bd);box-shadow:0 0 36px #e3a9b1}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0}
+.stamp{aspect-ratio:3/4;display:grid;place-items:center;border:1.5px dashed var(--rose);border-radius:50% 50% 40% 40%;color:var(--rose);transition:.5s}
+.stamp.on{background:var(--rose);border-style:solid;color:#fff;font-size:1.4rem}
+.stamp.new{animation:pop .7s}
+@keyframes pop{0%{transform:scale(.3)}70%{transform:scale(1.2)}}
+.bar{height:8px;background:#fff;border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--rose);transition:width .8s}
+.coupon{text-align:center;border:2px dashed var(--ink);border-radius:16px;padding:14px;margin-top:16px}
+.coupon b{display:block;font-size:2rem;letter-spacing:.15em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stats b{display:block;font-size:1.8rem}
+#qr img,#qr canvas{margin:12px auto;max-width:100%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body *{visibility:hidden}#poster,#poster *{visibility:visible}#poster{position:fixed;inset:0;text-align:center}#poster button{display:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+// Deja la URL y la clave vacías para usar el MODO DEMO.
+window.CONFIG = {
+  business: 'Estudio de María Celdrán',
+  reward: '10€',
+  icon: '💅',
+  supabaseUrl: '',
+  supabaseAnonKey: ''   // clave "anon public"; nunca la service_role
+};
+</script>
+<script>
+(() => {
+const C = window.CONFIG;
+
+function supabaseApi() {
+  const KEY = 'remember';
+  const store = () => localStorage.getItem(KEY) === '0' ? sessionStorage : localStorage;
+  const db = supabase.createClient(C.supabaseUrl, C.supabaseAnonKey, { auth: { storage: {
+    getItem: k => store().getItem(k),
+    setItem: (k, v) => store().setItem(k, v),
+    removeItem: k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }
+  } } });
+  const run = async q => { const { data, error } = await q; if (error) throw error; return data; };
+  return {
+    async me() {
+      const { session } = await run(db.auth.getSession());
+      if (!session) return null;
+      const p = await run(db.from('profiles').select().eq('id', session.user.id).single());
+      return { ...p, admin: await run(db.rpc('is_admin')) };
+    },
+    async auth({ email, password, name, signup, remember }) {
+      localStorage.setItem(KEY, remember ? '1' : '0');
+      await run(signup
+        ? db.auth.signUp({ email, password, options: { data: { name } } })
+        : db.auth.signInWithPassword({ email, password }));
+    },
+    logout: () => run(db.auth.signOut()),
+    checkIn: (p_token, p_pin) => run(db.rpc('check_in', { p_token, p_pin })),
+    clients: () => run(db.from('profiles').select().order('email')),
+    adjust: (p_user, p_delta) => run(db.rpc('admin_adjust', { p_user, p_delta })),
+    redeem: p_user => run(db.rpc('admin_redeem', { p_user })),
+    token: async () => (await run(db.from('settings').select('token').single())).token
+  };
+}
+
+// Demo: datos de prueba en este navegador. No es seguro; solo sirve para probar.
+function demoApi() {
+  const mk = (id, name, email, password, stamps, admin = false) =>
+    ({ id, name, email, password, stamps, admin, total_stamps: stamps, redeemed: 0, coupon: null, last_checkin: 0 });
+  let data, session = null;
+  try { data = JSON.parse(localStorage.getItem('demo')); session = localStorage.getItem('demoUser') || sessionStorage.getItem('demoUser'); } catch {}
+  data ||= [mk('1', 'Dueña', 'admin@demo.com', 'admin123', 0, true),
+            mk('2', 'Ana', 'ana@demo.com', 'demo123', 9),
+            mk('3', 'Lucía', 'lucia@demo.com', 'demo123', 4)];
+  const save = () => { try { localStorage.setItem('demo', JSON.stringify(data)); } catch {} };
+  const find = id => data.find(u => u.id === id);
+  const add = (u, d) => {
+    const n = Math.max(0, Math.min(10, u.stamps + d));
+    u.total_stamps += n - u.stamps; u.stamps = n;
+    u.coupon = n === 10 ? u.coupon || Math.random().toString(36).slice(2, 8).toUpperCase() : null;
+    save();
+  };
+  return {
+    demo: true,
+    me: async () => find(session) || null,
+    async auth({ email, password, name, signup, remember }) {
+      let u = data.find(x => x.email === email);
+      if (signup) {
+        if (u) throw new Error('Ese correo ya está registrado. Inicia sesión.');
+        data.push(u = mk(String(Date.now()), name, email, password, 0)); save();
+      } else if (!u || u.password !== password) throw new Error('Correo o contraseña incorrectos.');
+      session = u.id;
+      try { (remember ? localStorage : sessionStorage).setItem('demoUser', u.id); } catch {}
+    },
+    async logout() { session = null; try { localStorage.removeItem('demoUser'); sessionStorage.removeItem('demoUser'); } catch {} },
+    async checkIn(token, pin) {
+      const u = find(session);
+      if (token !== 'demo') return 'bad_token';
+      if (pin !== '1234') return 'bad_pin';
+      if (u.stamps >= 10) return 'full';
+      if (Date.now() - u.last_checkin < 12 * 3600e3) return 'wait';
+      u.last_checkin = Date.now(); add(u, 1); return 'ok';
+    },
+    clients: async () => data.filter(u => !u.admin),
+    adjust: async (id, d) => add(find(id), d),
+    async redeem(id) { const u = find(id); if (u.stamps === 10) { u.stamps = 0; u.coupon = null; u.redeemed++; save(); } },
+    token: async () => 'demo'
+  };
+}
+
+window.api = C.supabaseUrl ? supabaseApi() : demoApi();
+})();
+</script>
+<script>
+const C = window.CONFIG;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const token = new URLSearchParams(location.search).get('token');
+let signup = false, message = '', lastStamps = null;
+
+const MESSAGES = {
+  ok: '¡Visita registrada! Ya tienes un sello más.',
+  bad_pin: 'PIN incorrecto.',
+  blocked: 'Demasiados intentos. Prueba dentro de una hora.',
+  wait: 'Solo se puede sumar un sello cada 12 horas.',
+  bad_token: 'Este QR no es válido. Escanea el del mostrador.',
+  full: 'Tu tarjeta está completa. Canjea tu cupón antes de sumar más.',
+  no_auth: 'Vuelve a iniciar sesión.'
+};
+
+async function attempt(fn) {
+  try { await fn(); } catch (e) { message = e.message; }
+  await render().catch(e => { $('#app').textContent = 'No se pudo cargar. Recarga la página. ' + e.message; });
+}
+
+async function render() {
+  const user = await api.me();
+  const note = message ? `<p class="box" role="status">${esc(message)}</p>` : '';
+  message = '';
+  if (!user) return loginView(note);
+  if (user.admin) await adminView(user, note); else clientView(user, note);
+  $('#logout').onclick = () => attempt(() => { lastStamps = null; return api.logout(); });
+}
+
+function loginView(note) {
+  $('#app').innerHTML = `<h1>${esc(C.business)}</h1>
+    <p>10 visitas, ${esc(C.reward)} de descuento.</p>${note}
+    <form class="box">
+      ${signup ? '<input name="name" placeholder="Tu nombre" maxlength="60" required>' : ''}
+      <input name="email" type="email" placeholder="Correo electrónico" autocomplete="email" required>
+      <input name="password" type="password" placeholder="Contraseña" minlength="6" required
+        autocomplete="${signup ? 'new-password' : 'current-password'}">
+      <label><input type="checkbox" name="remember" checked> Recordar sesión</label>
+      <button class="wide">${signup ? 'Crear cuenta' : 'Entrar'}</button>
+      <button type="button" class="soft wide" id="switch">${signup ? 'Ya tengo cuenta' : 'Crear una cuenta nueva'}</button>
+    </form>
+    ${api.demo ? '<small>Demo: ana@demo.com / demo123. Dueña: admin@demo.com / admin123. PIN 1234.</small>' : ''}`;
+  $('#switch').onclick = () => { signup = !signup; attempt(() => {}); };
+  $('form').onsubmit = e => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target));
+    attempt(() => api.auth({ ...f, email: f.email.trim().toLowerCase(), signup, remember: !!f.remember }));
+  };
+}
+
+function clientView(u, note) {
+  const done = u.stamps >= 10, left = 10 - u.stamps;
+  const gained = lastStamps !== null && u.stamps > lastStamps;
+  const stamps = Array.from({ length: 10 }, (_, i) =>
+    `<div class="stamp ${i < u.stamps ? 'on' : ''} ${gained && i === u.stamps - 1 ? 'new' : ''}"
+      aria-label="Sello ${i + 1}${i < u.stamps ? ', conseguido' : ''}">${i < u.stamps ? C.icon : i + 1}</div>`).join('');
+  $('#app').innerHTML = `${note}
+    <section class="loyalty ${done ? 'done' : ''}">
+      <h1>${esc(C.business)}</h1><div>${esc(u.name || u.email)}</div>
+      <div class="stamps">${stamps}</div>
+      <div class="bar"><i style="width:${u.stamps * 10}%"></i></div>
+      <p>${done ? '¡Tarjeta completa! Enseña este cupón en el mostrador.'
+        : `Te ${left === 1 ? 'falta 1 visita' : `faltan ${left} visitas`} para tu descuento de ${esc(C.reward)}.`}</p>
+      ${done ? `<div class="coupon">Cupón de ${esc(C.reward)}<b>${esc(u.coupon)}</b></div>` : ''}
+    </section>
+    ${done ? '' : token ? `<form class="box" id="checkin">
+        <label for="pin">Entrega el móvil en el mostrador para que pongan el PIN</label>
+        <input id="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required>
+        <button class="wide">Dar sello</button></form>`
+      : '<p class="box">Para registrar tu visita, escanea el QR del mostrador.</p>'}
+    <button class="soft" id="logout">Cerrar sesión</button>`;
+  if (done && (lastStamps === null || gained))
+    window.confetti?.({ particleCount: 140, spread: 80, disableForReducedMotion: true });
+  lastStamps = u.stamps;
+  if ($('#checkin')) $('#checkin').onsubmit = e => {
+    e.preventDefault();
+    e.submitter.disabled = true;
+    attempt(async () => { message = MESSAGES[await api.checkIn(token, $('#pin').value)]; });
+  };
+}
+
+async function adminView(user, note) {
+  const list = await api.clients();
+  const url = `${location.origin}${location.pathname}?token=${await api.token()}`;
+  const sum = k => list.reduce((t, c) => t + c[k], 0);
+  $('#app').innerHTML = `<h1>Panel del salón</h1>${note}
+    <div class="box stats">
+      <div><b>${list.length}</b>clientas</div>
+      <div><b>${sum('total_stamps')}</b>sellos</div>
+      <div><b>${sum('redeemed')}</b>canjeados</div>
+    </div>
+    <div class="box" id="poster">
+      <h2>${esc(C.business)}</h2><p>Escanea y suma tu sello</p><div id="qr"></div>
+      <div class="row"><button class="soft" id="show">Ver QR</button>
+      <button class="soft" id="download">Descargar</button><button class="soft" id="print">Imprimir</button></div>
+    </div>
+    <input id="search" type="search" placeholder="Buscar por correo">
+    <div id="list"></div><button class="soft" id="logout">Cerrar sesión</button>`;
+
+  const qr = () => {
+    if (!$('#qr').firstChild) new QRCode($('#qr'), { text: url, width: 240, height: 240 });
+    return $('#qr canvas');
+  };
+  $('#show').onclick = qr;
+  $('#print').onclick = () => { qr(); setTimeout(() => print(), 200); };
+  $('#download').onclick = () => {
+    const a = document.createElement('a');
+    a.href = qr().toDataURL('image/png'); a.download = 'qr-salon.png'; a.click();
+  };
+
+  const draw = () => {
+    const q = $('#search').value.trim().toLowerCase();
+    $('#list').innerHTML = list.filter(c => c.email.toLowerCase().includes(q)).map(c => `
+      <div class="box" data-id="${esc(c.id)}">
+        <b>${esc(c.name)}</b><br>${esc(c.email)}<br>${c.stamps}/10 sellos
+        ${c.coupon ? `, cupón ${esc(c.coupon)}` : ''}
+        <div class="row">
+          <button class="soft" data-act="-1">Quitar sello</button>
+          <button class="soft" data-act="1">Añadir sello</button>
+          ${c.stamps === 10 ? '<button data-act="redeem">Marcar canjeado</button>' : ''}
+        </div>
+      </div>`).join('') || '<p>No hay clientas con ese correo.</p>';
+  };
+  $('#search').oninput = draw;
+  $('#list').onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const id = b.closest('[data-id]').dataset.id, act = b.dataset.act;
+    if (act === 'redeem' && !confirm('¿Canjear el cupón y poner la tarjeta a 0?')) return;
+    b.disabled = true;
+    attempt(() => act === 'redeem' ? api.redeem(id) : api.adjust(id, Number(act)));
+  };
+  draw();
+}
+
+attempt(() => {});
+</script>
+</body>
+</html>
